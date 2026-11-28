@@ -1,5 +1,7 @@
 # Consumed
 
+**2026-11-27:** Wings of Desire, *Wen Wenders*
+
 **2026-11-27:** Ways to Beg, Part 1, *TJ Sandella*
 
 **2026-11-26:** You Can See Everything, *Nathan Felder*
