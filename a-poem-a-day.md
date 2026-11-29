@@ -2,7 +2,7 @@
 
 I try to memorize a poem a day. Let's see how long I can keep this going.
 
-**2026-11-29:** [as I step into the chamber of our imagined love] -- Matthew Rohrer
+**2026-11-29:** [as I step into the chamber of our imagined love](as-i-step-into-the-chamber-of-our-imagined-love.html) -- Matthew Rohrer
 
 **2026-11-28:** [this is my challenge to you](this-is-my-challenge-to-you.html) -- Matthew Rohrer
 
