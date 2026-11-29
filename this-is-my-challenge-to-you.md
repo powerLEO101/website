@@ -4,7 +4,7 @@
 
 she said, laying a severely
 
-woulded crab on the table
+wounded crab on the table
 
 between us. And walked away.
 
