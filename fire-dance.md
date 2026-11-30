@@ -52,7 +52,7 @@ life happens every night
 
 on my living room floor:
 
-I write and read and write
+I writhe and read and write
 
 until almost dawn until
 
