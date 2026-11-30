@@ -1,4 +1,4 @@
-# I was wearned I might be losing her another peasant
+# I was warned I might be losing her another peasant
 
 *Matthew Rohrer*
 
