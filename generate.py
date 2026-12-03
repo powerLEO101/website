@@ -1,9 +1,21 @@
 #!/usr/bin/env python3
 """Run python3 generate.py in your content directory. Requires pandoc."""
 
+import os
 from pathlib import Path
 import shutil
 import subprocess
+
+
+def find_sources(output, extensions):
+    for root, dirs, files in os.walk("."):
+        folder = Path(root)
+        dirs[:] = [name for name in dirs
+                   if not name.startswith(".") and folder / name != output]
+        for name in files:
+            source = folder / name
+            if not name.startswith(".") and source.suffix.lower() in extensions and source.is_file():
+                yield source
 
 
 def main():
@@ -12,27 +24,27 @@ def main():
 
     extensions = {".md", ".markdown", ".rst", ".org", ".txt", ".textile",
                   ".html", ".htm", ".docx", ".odt", ".tex"}
-    sources = sorted(p for p in Path.cwd().iterdir()
-                     if p.is_file() and not p.name.startswith(".")
-                     and p.suffix.lower() in extensions)
+    output = Path("site")
+    sources = sorted(find_sources(output, extensions))
     if not sources:
         raise SystemExit("No supported documents found in the current directory.")
-    if len({p.stem for p in sources}) != len(sources):
+    if len({p.with_suffix(".html") for p in sources}) != len(sources):
         raise SystemExit("Documents with the same stem would overwrite each other; rename them first.")
 
     assets = Path(__file__).resolve().parent
-    output = Path("site")
-    output.mkdir(exist_ok=True)
     for source in sources:
+        destination = output / source.with_suffix(".html")
+        destination.parent.mkdir(parents=True, exist_ok=True)
         command = ["pandoc", str(source), "--standalone", "--to=html5",
                    "--template", str(assets / "page.template"),
                    "--css", str(assets / "style.css"),
                    "--metadata", "pagetitle=" + source.stem,
-                   "--embed-resources", "--output", str(output / (source.stem + ".html"))]
+                   "--resource-path", os.pathsep.join((str(source.parent), ".")),
+                   "--embed-resources", "--output", str(destination)]
         if source.suffix.lower() in {".md", ".markdown", ".txt"}:
             command.extend(["--from", "markdown-implicit_figures"])
         subprocess.run(command, check=True)
-        print(output / (source.stem + ".html"))
+        print(destination)
 
 
 if __name__ == "__main__":

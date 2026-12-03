@@ -2,14 +2,16 @@
 
 I try to memorize a poem a day. Let's see how long I can keep this going.
 
-**2026-11-30:** [I was warned I might be losing her another peasant](i-was-warned-i-might-be-losing-her-another-peasant.html) -- Matthew Rohrer
+**2026-12-02:** [the whenwlf](poems/the-whenwolf.html) -- Catherine Pierce
 
-**2026-11-29:** [as I step into the chamber of our imagined love](as-i-step-into-the-chamber-of-our-imagined-love.html) -- Matthew Rohrer
+**2026-11-30:** [I was warned I might be losing her another peasant](poems/i-was-warned-i-might-be-losing-her-another-peasant.html) -- Matthew Rohrer
 
-**2026-11-28:** [this is my challenge to you](this-is-my-challenge-to-you.html) -- Matthew Rohrer
+**2026-11-29:** [as I step into the chamber of our imagined love](poems/as-i-step-into-the-chamber-of-our-imagined-love.html) -- Matthew Rohrer
 
-**2026-11-27**: [a lion](a-lion.html) -- James Tate
+**2026-11-28:** [this is my challenge to you](poems/this-is-my-challenge-to-you.html) -- Matthew Rohrer
 
-**2026-11-26**: [abracadabra](abracadabra.html) -- TJ Sandella
+**2026-11-27**: [a lion](poems/a-lion.html) -- James Tate
 
-**2026-11-25**: [fire dance](fire-dance.html) -- James Tate
+**2026-11-26**: [abracadabra](poems/abracadabra.html) -- TJ Sandella
+
+**2026-11-25**: [fire dance](poems/fire-dance.html) -- James Tate
