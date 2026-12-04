@@ -1,12 +1,16 @@
 # Consumed
 
-**2026-11-30:** The Sky Contains the Plan, *Matthew Rohrer*
+bold are favorites.
+
+**2026-12-04:** Y Tu Mama Tambien, *Alfonso Cuarón*
+
+**2026-11-30:** **The Sky Contains the Plan**, *Matthew Rohrer*
 
 **2026-11-27:** Wings of Desire, *Wen Wenders*
 
 **2026-11-27:** Ways to Beg, Part 1, *TJ Sandella*
 
-**2026-11-26:** You Can See Everything, *Nathan Felder*
+**2026-11-26:** **You Can See Everything**, *Nathan Felder*
 
 **2026-11-25:** Oblivion Ha Ha, *James Tate*
 
