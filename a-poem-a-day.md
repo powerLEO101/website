@@ -2,6 +2,8 @@
 
 I try to memorize a poem a day. Let's see how long I can keep this going.
 
+**2026-12-05:** [quick-recovery](poems/quick-recovery.html) -- Jake Fournier
+
 **2026-12-03:** [demestic beat](poems/domestic-beast.html) -- Catherine Pierce
 
 **2026-12-02:** [the whenwlf](poems/the-whenwolf.html) -- Catherine Pierce
