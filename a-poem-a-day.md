@@ -2,7 +2,9 @@
 
 I try to memorize a poem a day. Let's see how long I can keep this going.
 
-**2026-12-05:** [quick-recovery](poems/quick-recovery.html) -- Jake Fournier
+**2026-12-06:** [butterfly marching off a violet](poems/butterfly-marching-off-a-violet.html) -- James Tate
+
+**2026-12-05:** [quick recovery](poems/quick-recovery.html) -- Jake Fournier
 
 **2026-12-03:** [demestic beat](poems/domestic-beast.html) -- Catherine Pierce
 
