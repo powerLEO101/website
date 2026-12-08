@@ -19,4 +19,4 @@ Zachary DeStefano, Noah Golub, **Zile Huang**, Julius Zhang, Sam Frank, and Mich
 
 ## Misc
 
-[A poem a day](a-poem-a-day.html), [thoughts on future](thoughts-on-future.html)
+[A poem a day](a-poem-a-day.html), [Terrance Tao's claude code window size increases over time](terrance-tao/the-size-of-terrance-taos.html), [thoughts on future](thoughts-on-future.html)
