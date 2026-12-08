@@ -19,4 +19,4 @@ Zachary DeStefano, Noah Golub, **Zile Huang**, Julius Zhang, Sam Frank, and Mich
 
 ## Misc
 
-[A poem a day](a-poem-a-day.html)
+[A poem a day](a-poem-a-day.html), [thoughts on future](thoughts-on-future.html)

@@ -18,6 +18,11 @@ def find_sources(output, extensions):
                 yield source
 
 
+def needs_rebuild(source, destination, shared_mtime):
+    return (not destination.is_file() or destination.stat().st_mtime_ns
+            < max(source.stat().st_mtime_ns, shared_mtime))
+
+
 def main():
     if not shutil.which("pandoc"):
         raise SystemExit("Install pandoc first, then run python3 generate.py.")
@@ -31,9 +36,15 @@ def main():
     if len({p.with_suffix(".html") for p in sources}) != len(sources):
         raise SystemExit("Documents with the same stem would overwrite each other; rename them first.")
 
-    assets = Path(__file__).resolve().parent
+    script = Path(__file__).resolve()
+    assets = script.parent
+    shared_mtime = max(p.stat().st_mtime_ns for p in
+                       (script, assets / "page.template", assets / "style.css"))
+    # embedded assets aren't tracked; run a clean build after changing them.
     for source in sources:
         destination = output / source.with_suffix(".html")
+        if not needs_rebuild(source, destination, shared_mtime):
+            continue
         destination.parent.mkdir(parents=True, exist_ok=True)
         command = ["pandoc", str(source), "--standalone", "--to=html5",
                    "--template", str(assets / "page.template"),
