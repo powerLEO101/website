@@ -14,8 +14,8 @@ Zachary DeStefano, Noah Golub, **Zile Huang**, Julius Zhang, Sam Frank, and Mich
 
 ## Poetry Publication
 
-1. **[This soup of chicken](https://www.tetheredliterary.com/issue-4/this-soup-of-chicken)**
--- Tethered Literary
+1. **[This soup of chicken](poems/this-soup-of-chicken.html)**
+-- [Tethered Literary](https://www.tetheredliterary.com/issue-4/this-soup-of-chicken)
 
 ## Misc
 
