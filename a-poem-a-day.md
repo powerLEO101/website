@@ -2,6 +2,8 @@
 
 I try to memorize a poem a day. Let's see how long I can keep this going.
 
+**2026-12-08:** [on earth](poems/on-earth.html) -- Jake Fournier
+
 **2026-12-07:** [man with wooden leg escapes prison](poems/man-with-wooden-leg-escapes-prison.html) -- James Tate
 
 **2026-12-06:** [butterfly marching off a violet](poems/butterfly-marching-off-a-violet.html) -- James Tate
