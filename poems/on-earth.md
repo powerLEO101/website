@@ -10,7 +10,7 @@ or flat without the portals
 
 &emsp; of our dungeons,
 
-the introspective pahse of
+the introspective phase of
 
 &emsp; our existence will end.
 
@@ -18,7 +18,7 @@ That we should be god
 
 &emsp; by being first their food
 
-re reject as shallow fate
+we reject as shallow fate
 
 &emsp; though they thrust
 
