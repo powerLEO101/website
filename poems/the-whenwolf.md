@@ -2,7 +2,7 @@
 
 *Catherine Pierce*
 
-The whenwolf is worries about
+The whenwolf is worried about
 
 its dentist appointment. Its flu shot.
 
@@ -44,7 +44,7 @@ as a small hourglass, blue sand falling
 
 through the elegant neck until
 
-the uppper globe is almost, almost empty,
+the upper globe is almost, almost empty,
 
 and then turning, just barely
 
