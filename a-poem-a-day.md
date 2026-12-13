@@ -2,6 +2,10 @@
 
 I try to memorize a poem a day. Let's see how long I can keep this going.
 
+**2026-12-12:** [butcher shop](poems/butcher-shop.html) -- Charles Simic
+
+**2026-12-11:** [needle](poems/needle.html) -- Charles Simic
+
 **2026-12-10:** [axe](poems/axe.html) -- Charles Simic
 
 **2026-12-09:** [fear](poems/fear.html) -- Charles Simic
