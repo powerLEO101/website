@@ -2,6 +2,10 @@
 
 bold are favorites.
 
+**2026-12-13:** Eyes Wide Shut, *Stanley Kubrick*
+
+**2026-12-13:** Dream Story, *Arthur Schnitzler*
+
 **2026-12-04:** Y Tu Mama Tambien, *Alfonso Cuarón*
 
 **2026-11-30:** **The Sky Contains the Plan**, *Matthew Rohrer*
