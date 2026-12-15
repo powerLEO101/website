@@ -2,6 +2,8 @@
 
 I try to memorize a poem a day. Let's see how long I can keep this going.
 
+**2026-12-14:** [doctor mary](poems/doctor-mary.html) -- Mary Jo Bang
+
 **2026-12-13:** [they sit together on the porch](poems/they-sit-together-on-the-porch.html) -- Wendell Berry
 
 **2026-12-12:** [butcher shop](poems/butcher-shop.html) -- Charles Simic
