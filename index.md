@@ -14,6 +14,7 @@ Zachary DeStefano, Noah Golub, **Zile Huang**, Julius Zhang, Sam Frank, and Mich
 
 ## Poetry Publication
 
+1. **[the trick](poems/the-trick.html)** -- [Greene Street Review](https://wp.nyu.edu/greenestreetreview/2026/12/14/the-trick/)
 1. **[This soup of chicken](poems/this-soup-of-chicken.html)**
 -- [Tethered Literary](https://www.tetheredliterary.com/issue-4/this-soup-of-chicken)
 
