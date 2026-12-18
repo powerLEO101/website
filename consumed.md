@@ -2,6 +2,8 @@
 
 bold are favorites.
 
+**2026-12-17:** Rise Up, *Matthew Rohrer*
+
 **2026-12-17:** Contempt, *Jean Luc Godard*
 
 **2026-12-13:** Eyes Wide Shut, *Stanley Kubrick*
