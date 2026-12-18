@@ -2,6 +2,8 @@
 
 I try to memorize a poem a day. Let's see how long I can keep this going.
 
+**2026-12-17:** [small craft talk warning](poems/small-craft-talk-warning.html) -- Dean Young
+
 **2026-12-16:** [belief in magic](poems/belief-in-magic.html) -- Dean Young
 
 **2026-12-15:** [becoming mary](poems/becoming-mary.html) -- Mary Jo Bang
