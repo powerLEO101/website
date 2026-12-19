@@ -30,7 +30,7 @@ if only one can find the direction needed
 
 and stuff like that.
 
-I said we were all homers and homos
+I said we were all homers not homos
 
 but my voice dwindled in the roar of Hurricane Edsel.
 
