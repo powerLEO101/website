@@ -2,6 +2,8 @@
 
 I try to memorize a poem a day. Let's see how long I can keep this going.
 
+**2026-12-20:** [ideograms](poems/ideograms.html) -- Matthew Rohrer
+
 **2026-12-19:** [breezeway](poems/breezeway.html) -- John Ashberry
 
 **2026-12-18:** [how to continue](poems/how-to-continue.html) -- John Ashberry
