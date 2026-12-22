@@ -2,6 +2,8 @@
 
 I try to memorize a poem a day. Let's see how long I can keep this going.
 
+**2026-12-21:** [poem for the east river](poems/poem-for-the-east-river.html) -- Matthew Rohrer
+
 **2026-12-20:** [ideograms](poems/ideograms.html) -- Matthew Rohrer
 
 **2026-12-19:** [breezeway](poems/breezeway.html) -- John Ashberry
