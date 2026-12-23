@@ -2,6 +2,10 @@
 
 I try to memorize a poem a day. Let's see how long I can keep this going.
 
+**2026-12-23:** [this living hand, now warm and capable](poems/this-living-hand-now-warm-and-capable.html) -- John Keats
+
+**2026-12-22:** [bright star, would I were stedfast as thou art](poems/bright-star-would-i-were-stedfast-as-thou-art.html) -- John Keats
+
 **2026-12-21:** [poem for the east river](poems/poem-for-the-east-river.html) -- Matthew Rohrer
 
 **2026-12-20:** [ideograms](poems/ideograms.html) -- Matthew Rohrer
