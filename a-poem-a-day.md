@@ -2,6 +2,8 @@
 
 I try to memorize a poem a day. Let's see how long I can keep this going.
 
+Poets to look into: Russel Edson, Claudia Rankine
+
 **2026-12-24:** [town of finding out about the love of god](poems/town-of-finding-out-about-the-love-of-god.html) -- Anne Carson
 
 **2026-12-23:** [this living hand, now warm and capable](poems/this-living-hand-now-warm-and-capable.html) -- John Keats

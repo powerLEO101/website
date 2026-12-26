@@ -2,6 +2,8 @@
 
 bold are favorites.
 
+**2026-12-25:** The Furthur Misadventures of Cliff Booth, *David Fincher*
+
 **2026-12-23:** Jarhead, *Sam Mendes*
 
 **2026-12-21:** The Elephant Man, *David Lynch*
