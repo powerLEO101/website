@@ -7,11 +7,11 @@ import shutil
 import subprocess
 
 
-def find_sources(output, extensions):
+def find_sources(output, static, extensions):
     for root, dirs, files in os.walk("."):
         folder = Path(root)
         dirs[:] = [name for name in dirs
-                   if not name.startswith(".") and folder / name != output]
+                   if not name.startswith(".") and folder / name not in (output, static)]
         for name in files:
             source = folder / name
             if not name.startswith(".") and source.suffix.lower() in extensions and source.is_file():
@@ -30,7 +30,8 @@ def main():
     extensions = {".md", ".markdown", ".rst", ".org", ".txt", ".textile",
                   ".html", ".htm", ".docx", ".odt", ".tex"}
     output = Path("site")
-    sources = sorted(find_sources(output, extensions))
+    static = Path("static")
+    sources = sorted(find_sources(output, static, extensions))
     if not sources:
         raise SystemExit("No supported documents found in the current directory.")
     if len({p.with_suffix(".html") for p in sources}) != len(sources):
@@ -56,6 +57,9 @@ def main():
             command.extend(["--from", "markdown-implicit_figures"])
         subprocess.run(command, check=True)
         print(destination)
+
+    if static.is_dir():
+        shutil.copytree(static, output, dirs_exist_ok=True)
 
 
 if __name__ == "__main__":

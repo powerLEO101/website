@@ -2,7 +2,9 @@
 
 I try to memorize a poem a day. Let's see how long I can keep this going.
 
-Poets to look into: Russel Edson, Claudia Rankine
+Poets to look into: Russel Edson, Claudia Rankine, William Shakespeare
+
+**2026-12-26:** [short talk on pain](poems/short-talk-on-pain.html) -- Anne Carson
 
 **2026-12-24:** [town of finding out about the love of god](poems/town-of-finding-out-about-the-love-of-god.html) -- Anne Carson
 

@@ -8,7 +8,10 @@ I am also interested in poetry.
 
 ## Computer Science Publication
 
-1. **[Spain: Succinct proofs for numerical computations](https://eprint.iacr.org/2026/1356)**  
+1. **[zk8: Efficient zero-knowledge proofs for byte circuits](zk8.pdf)**  
+**Zile Huang**, Zachary DeStefano, and Michael Walfish.  
+*eprint*
+1. **[Spain: Succinct proofs for numerical computations](spain.pdf)**  
 Zachary DeStefano, Noah Golub, **Zile Huang**, Julius Zhang, Sam Frank, and Michael Walfish.  
 *USENIX Symposium on Operating Systems Design and Implementation (OSDI), 2026.*
 
