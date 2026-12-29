@@ -2,7 +2,9 @@
 
 I try to memorize a poem a day. Let's see how long I can keep this going.
 
-Poets to look into: Russel Edson, Claudia Rankine, William Shakespeare
+Poets to look into: Russel Edson, Claudia Rankine, William Shakespeare, William Carlos William
+
+**2026-12-28:** [mary and her sisters](poems/mary-and-her-sisters.html) -- Mary Jo Bang
 
 **2026-12-27:** [apostle town](poems/apostle-town.html) -- Anne Carson
 
